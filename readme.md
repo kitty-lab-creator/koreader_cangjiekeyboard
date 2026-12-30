@@ -24,7 +24,7 @@
 
 ## 安裝方式
 
-1. [點擊下載 ui.zip](ui.zip)。
+1. [點擊下載 ui.zip](ui.zip)。若 GitHub 開啟預覽頁，按右上角 Download 圖示即可下載
 
 2. 解壓 `ui.zip` 後，在 Kindle 內的 KOReader 資料夾找到 `/frontend/ui` 資料夾，並按照以下目錄結構，將這 5 個檔案放入對應位置，完成後重啟 KOReader：
 
