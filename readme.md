@@ -24,7 +24,7 @@
 
 ## 安裝方式
 
-1. [點擊下載 ui.zip](https://github.com/kitty-lab-creator/koreader_cangjiekeyboard/releases/latest)。
+1. [點擊下載 ui.zip](https://github.com/kitty-lab-creator/koreader_cangjiekeyboard/releases/download/v1.0.0/ui.zip)。
 
 2. 解壓 `ui.zip` 後，在 Kindle 內的 KOReader 資料夾找到 `/frontend/ui` 資料夾，並按照以下目錄結構，將這 5 個檔案放入對應位置，完成後重啟 KOReader：
 
