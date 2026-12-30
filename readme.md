@@ -24,7 +24,7 @@
 
 ## 安裝方式
 
-1. [**點擊下載 ui.zip**](https://www.google.com/search?q=.%2Fui.zip%3Fraw%3Dtrue)。
+1. [點擊下載 ui.zip](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Fkitty-lab-creator%2Fkoreader_cangjiekeyboard%2Fraw%2Fmain%2Fui.zip)。
 
 2. 解壓 `ui.zip` 後，在 Kindle 內的 KOReader 資料夾找到 `/frontend/ui` 資料夾，並按照以下目錄結構，將這 5 個檔案放入對應位置，完成後重啟 KOReader：
 
@@ -38,6 +38,7 @@
 ├── widget/
 │   └── virtualkeyboard.lua      # 修改後的虛擬鍵盤檔案
 └── language.lua                 # 語言設定檔
+
 
 
 ```
